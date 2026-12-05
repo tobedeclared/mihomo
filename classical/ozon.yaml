@@ -1,6 +1,7 @@
 payload:
   - DOMAIN-SUFFIX,ozon.ru
   - DOMAIN-SUFFIX,ozone.ru
+  - DOMAIN-SUFFIX,ozonru.me
   - DOMAIN-SUFFIX,ozonusercontent.com
   - IP-CIDR,46.226.122.0/24,no-resolve
   - IP-CIDR,91.212.64.0/24,no-resolve
